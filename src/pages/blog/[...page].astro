@@ -17,8 +17,8 @@ export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
 const { page } = Astro.props;
 ---
 
-<Page title='Blog' description='View all posts' contentType='mixed'>
-    <h1>Blog (All Posts)</h1>
+<Page title='Posts' description='View all posts' contentType='mixed'>
+    <h1>Blog Posts</h1>
     To view by tag, visit the <a href="/sitemap#by-tag">site map</a>.
     <Pagination page={page} />
     <div class="blog-list">

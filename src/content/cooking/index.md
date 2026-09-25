@@ -1,10 +1,10 @@
 ---
-title: 'Notebook: Cooking'
+title: 'Cooking'
 grade: S
 customFolderOrder:
-# - sauces-condiments
+- sauces-condiments
 - eggs-dairy
-# - vegetables
+- vegetables
 - soups-stews
 - meat
 - seafood

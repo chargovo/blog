@@ -1,3 +1,3 @@
 ---
-title: "Notebook: Crafts"
+title: "Crafts"
 ---
